@@ -69,9 +69,9 @@ component's original commit (2023-07-19).
 """
 NIMBLE_CPP_COMPONENT: Final = "h2zero/esp-nimble-cpp"
 NIMBLE_CPP_COMPONENT_REPO: Final = "https://github.com/shammysha/esp-nimble-cpp"
-# Pin the HD-directed fork including the explicit <cstdint> include needed
-# by NimBLEEddystoneTLM with GCC 15 / ESP-IDF 6 (ESPHome 2026.12).
-NIMBLE_CPP_COMPONENT_REF: Final = "668f6b6d5a59dd8e979f1bbd1a498bb7e16ac1b9"
+# Pin the HD-directed fork including the explicit <cstdint> includes needed
+# by NimBLEEddystoneTLM and NimBLEUtils with GCC 15 / ESP-IDF 6 (ESPHome 2026.12).
+NIMBLE_CPP_COMPONENT_REF: Final = "9695d041c02e2b4d7493d45d41821cb09e1eab7d"
 
 """Binary sensors"""
 BINARY_SENSOR_STATE: Final = {
