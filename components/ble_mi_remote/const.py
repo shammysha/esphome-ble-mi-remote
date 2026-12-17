@@ -69,12 +69,9 @@ component's original commit (2023-07-19).
 """
 NIMBLE_CPP_COMPONENT: Final = "h2zero/esp-nimble-cpp"
 NIMBLE_CPP_COMPONENT_REPO: Final = "https://github.com/shammysha/esp-nimble-cpp"
-# BISECTION BUILD (nimble-cpp-bisect branch, not the reference - see
-# mi-tv-nimble140-work). Pinned to a plain upstream tag pushed to our fork,
-# advanced one step at a time toward current master to find which release
-# introduced the real-Mi-TV ~18.5-20.5s post-bond disconnect. Change only
-# this one line between rounds.
-NIMBLE_CPP_COMPONENT_REF: Final = "ble-mi-remote-hd-directed"
+# Pin the HD-directed fork including the explicit <cstdint> include needed
+# by NimBLEEddystoneTLM with GCC 15 / ESP-IDF 6 (ESPHome 2026.12).
+NIMBLE_CPP_COMPONENT_REF: Final = "668f6b6d5a59dd8e979f1bbd1a498bb7e16ac1b9"
 
 """Binary sensors"""
 BINARY_SENSOR_STATE: Final = {
